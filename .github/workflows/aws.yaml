@@ -5,7 +5,7 @@
 #     branches: [main]
 
 # jobs:
-#   Continuous-Integration:
+#   continuous-Integration:
 #     runs-on: ubuntu-latest
 
 #     steps:
